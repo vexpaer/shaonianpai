@@ -104,6 +104,7 @@ class ResourceLibraryActivity : AppCompatActivity() {
         })
         topRow.addView(ImageButton(this).apply {
             setImageResource(android.R.drawable.ic_menu_search)
+            setColorFilter(Color.WHITE)
             background = null
             layoutParams = LinearLayout.LayoutParams(dp(44), dp(44))
             setOnClickListener {

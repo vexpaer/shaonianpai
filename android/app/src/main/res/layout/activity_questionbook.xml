@@ -74,7 +74,8 @@
             android:contentDescription="分组与筛选"
             android:padding="7dp"
             android:scaleType="fitCenter"
-            android:src="@android:drawable/ic_menu_manage" />
+            android:src="@android:drawable/ic_menu_manage"
+            android:tint="#FFFFFF" />
 
         <ImageButton
             android:id="@+id/btnSearchToggle"
@@ -84,7 +85,8 @@
             android:contentDescription="搜索"
             android:padding="7dp"
             android:scaleType="fitCenter"
-            android:src="@android:drawable/ic_menu_search" />
+            android:src="@android:drawable/ic_menu_search"
+            android:tint="#FFFFFF" />
     </LinearLayout>
 
     <!-- Collapsible Search Bar -->
